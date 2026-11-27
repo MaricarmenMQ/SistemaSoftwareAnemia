@@ -1,0 +1,61 @@
+{
+  "fuente": "SIEN-HIS 2025, INS/CENAN, datos abiertos (Open Data Commons Attribution)",
+  "poblacion": "Niños de 6 a 59 meses atendidos en establecimientos del MINSA",
+  "criterio": "Ajuste OMS 2024 (NTS N.º 213-MINSA/DGIESP-2024) y cortes OMS por edad",
+  "bandas": [
+    {
+      "desde": 0,
+      "hasta": 1000,
+      "etiqueta": "< 1000",
+      "n": 764428,
+      "hb_mediana": 11.6,
+      "prevalencia_oms_2024": 10.0,
+      "prevalencia_sin_ajuste": 7.7
+    },
+    {
+      "desde": 1000,
+      "hasta": 2500,
+      "etiqueta": "1000–2499",
+      "n": 130379,
+      "hb_mediana": 12.7,
+      "prevalencia_oms_2024": 19.0,
+      "prevalencia_sin_ajuste": 2.0
+    },
+    {
+      "desde": 2500,
+      "hasta": 3200,
+      "etiqueta": "2500–3199",
+      "n": 165942,
+      "hb_mediana": 13.5,
+      "prevalencia_oms_2024": 14.2,
+      "prevalencia_sin_ajuste": 0.8
+    },
+    {
+      "desde": 3200,
+      "hasta": 3700,
+      "etiqueta": "3200–3699",
+      "n": 116153,
+      "hb_mediana": 13.8,
+      "prevalencia_oms_2024": 18.8,
+      "prevalencia_sin_ajuste": 0.7
+    },
+    {
+      "desde": 3700,
+      "hasta": 4000,
+      "etiqueta": "3700–3999",
+      "n": 55274,
+      "hb_mediana": 14.2,
+      "prevalencia_oms_2024": 17.5,
+      "prevalencia_sin_ajuste": 0.5
+    },
+    {
+      "desde": 4000,
+      "hasta": 6000,
+      "etiqueta": "≥ 4000",
+      "n": 9805,
+      "hb_mediana": 14.7,
+      "prevalencia_oms_2024": 12.0,
+      "prevalencia_sin_ajuste": 0.3
+    }
+  ]
+}

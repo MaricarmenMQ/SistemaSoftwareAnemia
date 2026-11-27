@@ -1,0 +1,26 @@
+{
+  "conjuntiva": {
+    "imagenes_prueba": 289,
+    "auc_prueba": {
+      "logistica": 0.612,
+      "gradient_boosting": 0.751,
+      "logistica_a_y_eritema": 0.573
+    }
+  },
+  "palma": {
+    "imagenes_prueba": 296,
+    "auc_prueba": {
+      "logistica": 0.614,
+      "gradient_boosting": 0.742,
+      "logistica_a_y_eritema": 0.616
+    }
+  },
+  "una": {
+    "imagenes_prueba": 299,
+    "auc_prueba": {
+      "logistica": 0.67,
+      "gradient_boosting": 0.631,
+      "logistica_a_y_eritema": 0.535
+    }
+  }
+}

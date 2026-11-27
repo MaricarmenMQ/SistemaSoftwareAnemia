@@ -1,0 +1,201 @@
+{
+  "formatVersion": 1,
+  "database": {
+    "version": 3,
+    "identityHash": "6c316bca262460b78a9d645321c8c195",
+    "entities": [
+      {
+        "tableName": "tamizajes",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `fechaMillis` INTEGER NOT NULL, `codigoParticipante` TEXT NOT NULL, `edadMeses` INTEGER NOT NULL, `sexo` TEXT NOT NULL, `altitudMsnm` INTEGER NOT NULL, `hbObservada` REAL, `rutaConjuntiva` TEXT NOT NULL, `rutaPalma` TEXT NOT NULL, `rutaUna` TEXT NOT NULL, `probabilidadIa` REAL NOT NULL, `probConjuntiva` REAL, `probPalma` REAL, `probUna` REAL, `modeloIa` TEXT NOT NULL, `iaSimulada` INTEGER NOT NULL, `consentimiento` INTEGER NOT NULL DEFAULT 0, `establecimiento` TEXT NOT NULL DEFAULT '', `responsable` TEXT NOT NULL DEFAULT '', `metodoHb` TEXT, `duracionSegundos` INTEGER)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fechaMillis",
+            "columnName": "fechaMillis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "codigoParticipante",
+            "columnName": "codigoParticipante",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "edadMeses",
+            "columnName": "edadMeses",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "sexo",
+            "columnName": "sexo",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "altitudMsnm",
+            "columnName": "altitudMsnm",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "hbObservada",
+            "columnName": "hbObservada",
+            "affinity": "REAL",
+            "notNull": false
+          },
+          {
+            "fieldPath": "rutaConjuntiva",
+            "columnName": "rutaConjuntiva",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rutaPalma",
+            "columnName": "rutaPalma",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "rutaUna",
+            "columnName": "rutaUna",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "probabilidadIa",
+            "columnName": "probabilidadIa",
+            "affinity": "REAL",
+            "notNull": true
+          },
+          {
+            "fieldPath": "probConjuntiva",
+            "columnName": "probConjuntiva",
+            "affinity": "REAL",
+            "notNull": false
+          },
+          {
+            "fieldPath": "probPalma",
+            "columnName": "probPalma",
+            "affinity": "REAL",
+            "notNull": false
+          },
+          {
+            "fieldPath": "probUna",
+            "columnName": "probUna",
+            "affinity": "REAL",
+            "notNull": false
+          },
+          {
+            "fieldPath": "modeloIa",
+            "columnName": "modeloIa",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "iaSimulada",
+            "columnName": "iaSimulada",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "consentimiento",
+            "columnName": "consentimiento",
+            "affinity": "INTEGER",
+            "notNull": true,
+            "defaultValue": "0"
+          },
+          {
+            "fieldPath": "establecimiento",
+            "columnName": "establecimiento",
+            "affinity": "TEXT",
+            "notNull": true,
+            "defaultValue": "''"
+          },
+          {
+            "fieldPath": "responsable",
+            "columnName": "responsable",
+            "affinity": "TEXT",
+            "notNull": true,
+            "defaultValue": "''"
+          },
+          {
+            "fieldPath": "metodoHb",
+            "columnName": "metodoHb",
+            "affinity": "TEXT",
+            "notNull": false
+          },
+          {
+            "fieldPath": "duracionSegundos",
+            "columnName": "duracionSegundos",
+            "affinity": "INTEGER",
+            "notNull": false
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [],
+        "foreignKeys": []
+      },
+      {
+        "tableName": "encuestas_sus",
+        "createSql": "CREATE TABLE IF NOT EXISTS `${TABLE_NAME}` (`id` INTEGER PRIMARY KEY AUTOINCREMENT NOT NULL, `fechaMillis` INTEGER NOT NULL, `responsable` TEXT NOT NULL, `respuestas` TEXT NOT NULL, `puntaje` REAL NOT NULL)",
+        "fields": [
+          {
+            "fieldPath": "id",
+            "columnName": "id",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "fechaMillis",
+            "columnName": "fechaMillis",
+            "affinity": "INTEGER",
+            "notNull": true
+          },
+          {
+            "fieldPath": "responsable",
+            "columnName": "responsable",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "respuestas",
+            "columnName": "respuestas",
+            "affinity": "TEXT",
+            "notNull": true
+          },
+          {
+            "fieldPath": "puntaje",
+            "columnName": "puntaje",
+            "affinity": "REAL",
+            "notNull": true
+          }
+        ],
+        "primaryKey": {
+          "autoGenerate": true,
+          "columnNames": [
+            "id"
+          ]
+        },
+        "indices": [],
+        "foreignKeys": []
+      }
+    ],
+    "views": [],
+    "setupQueries": [
+      "CREATE TABLE IF NOT EXISTS room_master_table (id INTEGER PRIMARY KEY,identity_hash TEXT)",
+      "INSERT OR REPLACE INTO room_master_table (id,identity_hash) VALUES(42, '6c316bca262460b78a9d645321c8c195')"
+    ]
+  }
+}
